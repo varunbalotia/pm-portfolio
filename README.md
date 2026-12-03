@@ -6,7 +6,7 @@ I turn ambiguous, high-stakes workflows into working software: eval pipelines fo
 reconciliation engines for finance ops, and offline-first tools for low-connectivity users.
 I prototype with AI tools daily, ship to real users weekly, and measure what changes.
 
-**Live demos + source code:** [ai-builds-portfolio](⟨https://github.com/varunbalotia/ai-builds-portfolio⟩) · **Contact:** ⟨varunbalotia@gmail.com⟩ · [LinkedIn]((https://www.linkedin.com/in/varunbalotia/))
+**Live demos + source code:** [ai-builds-portfolio](⟨https://github.com/varunbalotia/ai-builds-portfolio⟩) · **Contact:** ⟨varunbalotia@gmail.com⟩ · [LinkedIn](https://www.linkedin.com/in/varunbalotia/)
 
 ---
 
@@ -74,4 +74,4 @@ what I cut from v1, and the metrics I'd hold myself to.
 
 ---
 
-**Contact:** ⟨email⟩ · [LinkedIn](⟨https://www.linkedin.com/in/varunbalotia/⟩) · [GitHub](⟨https://github.com/varunbalotia⟩)
+**Contact:** ⟨email⟩ · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](⟨https://github.com/varunbalotia⟩)
