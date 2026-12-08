@@ -1,77 +1,72 @@
-# ⟨Varun⟩ — AI Product Manager
+# ⟨Your Name⟩ — AI Product Manager
 
-> **AI PM who ships working prototypes in a day — agentic workflows, evaluation systems, and public-sector AI.**
+> **AI Product Manager | LLM evaluation, AI governance, public-sector deployment**
 
-I turn ambiguous, high-stakes workflows into working software: eval pipelines for compliance,
-reconciliation engines for finance ops, and offline-first tools for low-connectivity users.
-I prototype with AI tools daily, ship to real users weekly, and measure what changes.
+⟨Line 1 — what you build and for whom.⟩
+⟨Line 2 — the evidence: scale, outcome, or notable deployment.⟩
+⟨Line 3 — where you're pointed next: eval infrastructure, AI product ops, or agentic systems.⟩
 
-**Live demos + source code:** [ai-builds-portfolio](⟨https://github.com/varunbalotia/ai-builds-portfolio⟩) · **Contact:** ⟨varunbalotia@gmail.com⟩ · [LinkedIn](https://www.linkedin.com/in/varunbalotia/)
-
----
-
-## Projects
-
-### 1. GRC Evaluation Engine — AI compliance checking at ⟨N⟩× speed
-*Flagship · AI PM · evaluation systems*
-
-| | |
-|---|---|
-| **Problem** | ⟨Who the user is and the specific pain — e.g. "Compliance teams manually check 40+ control requirements across vendor documents; each review takes 3 hours and misses items when volume spikes."⟩ |
-| **What I built** | ⟨1–2 lines — e.g. "An LLM-based eval pipeline that scores each control requirement against source documents, with citation-backed reasoning and a human-review queue for low-confidence items."⟩ |
-| **Outcome** | ⟨A number. e.g. "Cut review time from 3 hours to 15 minutes across 40+ checks; ⟨N⟩ users ran ⟨N⟩ reviews in the first ⟨N⟩ weeks."⟩ |
-| **Links** | [Live demo](⟨url⟩) · [Code](⟨url⟩) · [Case study](case-studies/grc-eval-engine.md) |
-
-### 2. Payment Reconciliation — ⟨one-line value proposition⟩
-*Fintech ops · ⟨agentic / automation⟩*
-
-| | |
-|---|---|
-| **Problem** | ⟨The reconciliation gap — e.g. "Ops teams match settlements to orders across 3 systems by hand; unmatched entries are found days late and escalate into support tickets."⟩ |
-| **What I built** | ⟨What the tool does in one or two lines.⟩ |
-| **Outcome** | ⟨Number: match rate, time saved, error reduction.⟩ |
-| **Links** | [Live demo](⟨url⟩) · [Code](⟨url⟩) · [Case study](case-studies/payment-reconciliation.md) |
-
-### 3. Bihar Health KPI — ⟨one-line value proposition⟩
-*Public sector · data products*
-
-| | |
-|---|---|
-| **Problem** | ⟨The measurement gap — e.g. "Health program staff track KPIs in spreadsheets; district-level reporting lags by ⟨N⟩ weeks, so problems surface after they've compounded."⟩ |
-| **What I built** | ⟨What the tool does.⟩ |
-| **Outcome** | ⟨Number or qualitative signal.⟩ |
-| **Links** | [Live demo](⟨url⟩) · [Code](⟨url⟩) · [Case study](case-studies/bihar-health-kpi.md) |
-
-### 4. Census Offline App — ⟨one-line value proposition⟩
-*Public sector · offline-first*
-
-| | |
-|---|---|
-| **Problem** | ⟨The connectivity constraint — e.g. "Field enumerators work in areas with no reliable network; data collected on paper is re-entered later, creating transcription errors and lost records."⟩ |
-| **What I built** | ⟨What the tool does.⟩ |
-| **Outcome** | ⟨Number or qualitative signal.⟩ |
-| **Links** | [Live demo](⟨url⟩) · [Code](⟨url⟩) · [Case study](case-studies/census-offline-app.md) |
+**Portfolio:** this repo · **Live AI builds:** [prototypes.md](prototypes.md) · **Contact:** ⟨email⟩ · [LinkedIn](⟨url⟩) · [rniam.com/grc](⟨url⟩)
 
 ---
 
-## How I work
+## Case studies
 
-**Prototype → user → measure → cut.** I build the thinnest working version with AI tools,
-put it in front of ⟨N⟩ real users within days, and let the evidence decide what survives v1.
-Every project above has a case study covering the problem evidence, the options I rejected,
-what I cut from v1, and the metrics I'd hold myself to.
+### 01. AI Answer Evaluation
+*Flagship · LLM evaluation · release gates*
 
-## User evidence
+| | |
+|---|---|
+| **Problem** | ⟨The eval gap — e.g. "LLM answers were reviewed ad hoc by humans; no baseline, no gold set, no release gate, so quality regressions shipped silently."⟩ |
+| **What I did** | ⟨1–2 lines — e.g. "Built an eval harness with a human-graded gold set, automated scoring, and a release gate that decided whether a model change shipped."⟩ |
+| **Result** | ⟨Honest range or number — e.g. "Hallucination rate cut from ~X% to ~Y% on a ⟨N⟩-item eval set; grader agreement ~Z%."⟩ |
+| **Read** | [01-ai-answer-evaluation.md](case-studies/01-ai-answer-evaluation.md) |
 
-⟨FILLED IN STEP 13 — leave this heading with a placeholder line for now:
-"Feedback from ⟨N⟩ users across ⟨project⟩; the top 3 insights and the change I made are in the case study."⟩
+### 02. Regulatory Chatbot
+*AI governance · regulated deployment*
+
+| | |
+|---|---|
+| **Problem** | ⟨…⟩ |
+| **What I did** | ⟨…⟩ |
+| **Result** | ⟨…⟩ |
+| **Read** | [02-regulatory-chatbot.md](case-studies/02-regulatory-chatbot.md) |
+
+### 03. AI Agent Evaluation Product
+*Agentic AI · evaluation*
+
+| | |
+|---|---|
+| **Problem** | ⟨…⟩ |
+| **What I did** | ⟨…⟩ |
+| **Result** | ⟨…⟩ |
+| **Read** | [03-ai-agent-eval-product.md](case-studies/03-ai-agent-eval-product.md) |
+
+### 04. State Utility AI Proposal
+*Public sector · proposal → product*
+
+| | |
+|---|---|
+| **Problem** | ⟨…⟩ |
+| **What I did** | ⟨…⟩ |
+| **Result** | ⟨Redacted if needed — e.g. "Won ⟨N⟩-phase pilot approval; scope redacted for confidentiality."⟩ |
+| **Read** | [04-state-utility-ai-proposal.md](case-studies/04-state-utility-ai-proposal.md) |
+
+---
+
+## I prototype fast
+
+Four working AI builds, each with a live demo and source code — linked in **[prototypes.md](prototypes.md)**.
+
+I move from problem → working prototype → user feedback in days, not weeks. Each case study above covers the problem evidence, the options I rejected, the eval design, and the metric I held myself to.
+
+---
 
 ## PM artifacts
 
-- [PRD: Reconciliation v2](prds/reconciliation-v2-prd.md)
-- [Experiment plan](metrics/experiment-plan.md)
-- [Product teardown](teardowns/) — ⟨added Step 10⟩
+- [PRD: Answer Evaluation v2](prds/answer-eval-v2-prd.md)
+- [Metrics & experiment plan](metrics/answer-eval-metrics-plan.md)
 
 ---
 
-**Contact:** ⟨email⟩ · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](⟨https://github.com/varunbalotia⟩)
+**Contact:** ⟨email⟩ · [LinkedIn](⟨url⟩) · [GitHub](⟨profile⟩) · [rniam.com/grc](⟨url⟩)
