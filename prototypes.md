@@ -15,6 +15,7 @@ This file tracks the live tools, production features, and working prototypes ref
  --- 
   ![EaseMyPrep Upload Flow](assets/easemyprep-upload.png)
   *Upload interface: paper type, format, and language selection.*
+  
  --- 
   ![EaseMyPrep Submission Queue](assets/easemyprep-queue.png)
   *The 7-dimension rubric and asynchronous "In Queue" processing state.*
