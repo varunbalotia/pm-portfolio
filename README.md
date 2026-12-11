@@ -6,7 +6,7 @@ I build AI systems for high-stakes domains (education, compliance, public sector
 Shipped v2 of an AI answer evaluation engine at EaseMyPrep, cutting manual grading time from over a day to minutes while reducing hallucination by ~25%. 
 Focused on building eval infrastructure, agentic workflows, and responsible AI deployment in regulated environments.
 
-**Portfolio:** this repo · **Live AI builds:** [prototypes.md](prototypes.md) · **Contact:** ⟨your-email⟩ · [LinkedIn](⟨url⟩) · [rniam.com/grc](https://rniam.com/grc/)
+**Portfolio:** this repo · **Live AI builds:** [prototypes.md](prototypes.md) · **Contact:** ⟨varunbalotia@gmail.com⟩ · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [rniam.com/grc](https://rniam.com/grc/)
 
 ---
 
@@ -74,4 +74,4 @@ I move from problem → working prototype → user feedback in days, not weeks. 
 
 ---
 
-**Contact:** ⟨your-email⟩ · [LinkedIn](⟨url⟩) · [GitHub](⟨url⟩) · [rniam.com/grc](https://rniam.com/grc/)
+**Contact:** ⟨varunbalotia@gmail.com⟩ · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](https://github.com/varunbalotia) · [rniam.com/grc](https://rniam.com/grc/)
