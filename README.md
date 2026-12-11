@@ -6,7 +6,7 @@ I build AI systems for high-stakes domains (education, compliance, public sector
 Recently, I shipped v2 of an AI answer evaluation engine at EaseMyPrep, cutting manual grading time from over a day to minutes while reducing hallucination across four failure modes by ~25%. 
 Focused on building eval infrastructure, agentic workflows, and responsible AI deployment in regulated environments.
 
-The Strategy: This repo (PRDs, case studies, evals) · The Builds: [Vibe-Coded AI Portfolio](https://github.com/varunbalotia/ai-builds-portfolio) · **Contact:** [Gmail](varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GRC Engine](https://rniam.com/grc/)
+**The Strategy:** This repo (PRDs, case studies, evals) · **The Builds:** [Vibe-Coded AI Portfolio](https://github.com/varunbalotia/ai-builds-portfolio) · **Contact:** [Gmail](mailto:varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GRC Engine](https://rniam.com/grc/)
 
 ---
 
@@ -20,7 +20,7 @@ The Strategy: This repo (PRDs, case studies, evals) · The Builds: [Vibe-Coded A
 | **Quality** | Evals & quality metrics | [Case study 01 §6](case-studies/01-ai-answer-evaluation.md) — golden set, grader agreement · [Metrics plan](metrics/answer-eval-metrics-plan.md) — ship/iterate/kill rule |
 | **Systems** | Agents & workflows | [Case study 03](case-studies/03-ai-agent-eval-product.md) — 5-stage pipeline, human-in-the-loop trace review |
 | **Architecture** | RAG vs fine-tuning | [Case study 02](case-studies/02-regulatory-chatbot.md) — why RAG won for citation traceability |
-| **Craft** | AI prototyping | [prototypes.md](prototypes.md) — three live demos + GRC, each built from a written spec |
+| **Craft** | AI prototyping | [prototypes.md](prototypes.md) — production screenshots + live builds, each built from a written spec |
 | **Craft** | Prompt & context design | [Case study 01 §6](case-studies/01-ai-answer-evaluation.md) — pre-generation injection gate, instruction hierarchy |
 | **Foundations** | LLM fundamentals | [Case study 01 §6](case-studies/01-ai-answer-evaluation.md) — context window limits, JIT retrieval |
 
@@ -75,7 +75,7 @@ The Strategy: This repo (PRDs, case studies, evals) · The Builds: [Vibe-Coded A
 Specs and evals are the hard part, but I also build the prototypes to test them. 
 See my **[Vibe-Coded AI Builds Portfolio](https://github.com/varunbalotia/ai-builds-portfolio)** for the working Python/HTML tools, the AI prompts used, and the manual code fixes. 
 
-Specific demos referenced in the case studies below are linked in **[prototypes.md](prototypes.md)**..
+Specific production screenshots and demos referenced in the case studies are linked in **[prototypes.md](prototypes.md)**.
 
 ---
 
@@ -91,4 +91,4 @@ Specific demos referenced in the case studies below are linked in **[prototypes.
 
 ---
 
-**Contact:** [Gmail](varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](https://github.com/varunbalotia) · [GRC Engine](https://rniam.com/grc/)
+**Contact:** [Gmail](mailto:varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](https://github.com/varunbalotia) · [GRC Engine](https://rniam.com/grc/)
