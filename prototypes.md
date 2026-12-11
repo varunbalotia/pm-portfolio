@@ -1,29 +1,44 @@
-# Live Builds & Prototypes
+# Live Builds & Interactive Wireframes
 
-This file links the working demos and production tools referenced in the case studies. All builds are designed to demonstrate the core PM logic (specs, evals, and gates) before production scale.
+This file tracks the live tools, production features, and working prototypes referenced in the case studies. 
+
+> **Note on Code:** The source code, vibe-coding prompts, and instructor walkthroughs for these tools live in my [AI-Builds Portfolio](https://github.com/varunbalotia/ai-builds-portfolio). 
+
+---
 
 ### 1. AI Answer Evaluation (Flagship)
 - **Status:** Live in production at EaseMyPrep (login required for students).
-- **Production Screenshot:** 
-  ![EaseMyPrep AI Evaluation UI](assets/easemyprep-eval-screenshot.png)
-  *(Screenshot of the live v2 feature in production, showing paper-aware rubric selection and JSON output. Test account used; no real student data.)*
-- **What it demonstrates:** Paper-aware rubric selection, release gates, confidence-based model routing, and schema validation.
+- **Production Screenshots:**
+  
+  ![EaseMyPrep Dashboard](assets/easemyprep-dashboard.png)
+  *Main dashboard showing the AI Copy Check entry point.*
+  
+  ![EaseMyPrep Upload Flow](assets/easemyprep-upload.png)
+  *Upload interface: paper type, format, and language selection.*
+  
+  ![EaseMyPrep Submission Queue](assets/easemyprep-queue.png)
+  *The 7-dimension rubric and asynchronous "In Queue" processing state.*
+  
+- **What it demonstrates:** Paper-aware rubric selection, release gates, confidence-based model routing, and async evaluation workflows.
 - **Case Study:** [01-ai-answer-evaluation.md](case-studies/01-ai-answer-evaluation.md)
 
-### 2. Regulatory Chatbot
-- **Status:** Prototype (Heuristic proxy).
-- **Demo:** [Link to your Canvas demo URL once built]
-- **What it demonstrates:** Intent-based structured retrieval, citation verification, and confidence gating.
-- **Case Study:** [02-regulatory-chatbot.md](case-studies/02-regulatory-chatbot.md)
-
-### 3. AI Agent Evaluation Product (GRC)
+### 2. AI Agent Evaluation Product (GRC)
 - **Status:** Live production tool.
-- **Demo:** [rniam.com/grc/](https://rniam.com/grc/)
-- **What it demonstrates:** 5-stage agentic pipeline, security injection gates, and SHAP audit trails.
+- **Live URL:** [rniam.com/grc/](https://rniam.com/grc/)
+- **Production UI:**
+  
+  ![GRC Evaluation Report](assets/grc-evaluation-report.png)
+  *The live evaluation report showing RAGAS quality, compliance scoring, bias fairness, and generated risk flags.*
+  
+- **What it demonstrates:** 5-stage agentic pipeline, security injection gates, SHAP audit trails, and domain-specific risk flagging.
 - **Case Study:** [03-ai-agent-eval-product.md](case-studies/03-ai-agent-eval-product.md)
 
+### 3. Regulatory Chatbot
+- **Status:** Prototype / UI wireframe (Build in progress).
+- **What it demonstrates:** Intent-based structured retrieval, citation verification, and confidence gating. 
+- **Case Study:** [02-regulatory-chatbot.md](case-studies/02-regulatory-chatbot.md)
+
 ### 4. State Utility AI Proposal
-- **Status:** Proposal / Mockup.
-- **Demo:** [Link to your Canvas demo URL once built]
+- **Status:** Proposal / Architecture Mockup.
 - **What it demonstrates:** Product strategy, KPI mapping, and public-sector AI governance.
 - **Case Study:** [04-state-utility-ai-proposal.md](case-studies/04-state-utility-ai-proposal.md)
