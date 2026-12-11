@@ -6,7 +6,7 @@ I build AI systems for high-stakes domains (education, compliance, public sector
 Recently, I shipped v2 of an AI answer evaluation engine at EaseMyPrep, cutting manual grading time from over a day to minutes while reducing hallucination across four failure modes by ~25%. 
 Focused on building eval infrastructure, agentic workflows, and responsible AI deployment in regulated environments.
 
-**Portfolio:** this repo · **Live AI builds:** [prototypes.md](prototypes.md) · **Contact:** varunbalotia@gmail.com · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [rniam.com/grc](https://rniam.com/grc/)
+The Strategy: This repo (PRDs, case studies, evals) · The Builds: [Vibe-Coded AI Portfolio](https://github.com/varunbalotia/ai-builds-portfolio) · **Contact:** varunbalotia@gmail.com · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [rniam.com/grc](https://rniam.com/grc/)
 
 ---
 
@@ -72,9 +72,10 @@ Focused on building eval infrastructure, agentic workflows, and responsible AI d
 
 ## I prototype fast
 
-Live production features and working prototypes, each built from a written spec and an evaluation plan — linked in **[prototypes.md](prototypes.md)**.
+Specs and evals are the hard part, but I also build the prototypes to test them. 
+See my **[Vibe-Coded AI Builds Portfolio](https://github.com/varunbalotia/ai-builds-portfolio)** for the working Python/HTML tools, the AI prompts used, and the manual code fixes. 
 
-I move from problem → working prototype → user feedback in days, not weeks. Each case study above covers the problem evidence, the options I rejected, the eval design, and the metric I held myself to. The code is the cheap part; specs and evals are where the product risk actually lives.
+Specific demos referenced in the case studies below are linked in **[prototypes.md](prototypes.md)**..
 
 ---
 
