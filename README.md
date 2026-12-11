@@ -1,4 +1,4 @@
-# Varun — AI Product Manager
+# Varun — AI Native Product Manager
 
 > **AI Product Manager | LLM evaluation, AI governance, public-sector deployment**
 
