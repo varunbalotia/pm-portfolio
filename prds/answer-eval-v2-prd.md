@@ -80,12 +80,11 @@ on "missing" flags rising above ⟨threshold⟩ in production.
 
 | Risk | Mitigation | Outcome |
 |---|---|---|
-| 60 topic skills expensive to build and incomplete at launch | Ship top 10 topics first; fall back to paper-level rubric for the rest | ⟨what happened⟩ |
-| Rubric selector misclassifies ambiguous GS1/GS3 crossover questions | Show the selected rubric to the user; allow manual override before scoring | ⟨what happened⟩ |
-| Grounding check adds latency per evaluation | Run in parallel with scoring, not sequentially | ⟨what happened⟩ |
-| Confidence gate routes too many answers to human review | Measure override rate in beta; tune threshold on real data | ⟨what happened⟩ |
-| Handwritten scans fail OCR, stopping the pipeline at the first gate | Surface a clear failure message; do not attempt to score illegible input | ⟨what happened⟩ |
-
+| 60 topic skills expensive to build and incomplete at launch | Ship top 10 topics first; fall back to paper-level rubric for the rest | **Pivoted to Auto-Generation:** Manually building 60 skills was too slow. We created a separate bank of prior knowledge (keywords, styles, facts) and joined it with LLM-generated rubrics. The LLM auto-drafted the skills, which were then human-reviewed. |
+| Rubric selector misclassifies ambiguous GS1/GS3 crossover questions | Show the selected rubric to the user; allow manual override before scoring | **Manual Override Added:** Yes, for ambiguous crossover topics (e.g., "women empowerment"), it sometimes guessed wrong. We added a manual override dropdown so users can select GS1 or GS3 before uploading. |
+| Grounding check adds latency per evaluation | Run in parallel with scoring, not sequentially | **Cached OCR:** The initial version was too slow (9s+). We solved this by caching the OCR text so the grounding check didn't have to re-process the image, bringing latency back down to acceptable levels. |
+| Confidence gate routes too many answers to human review | Measure override rate in beta; tune threshold on real data | **Threshold Tuning:** The initial gate was too strict and routed ~40% of answers to humans. We tuned the confidence threshold on real beta data to bring the manual review load down to ~15%. |
+| Handwritten scans fail OCR, stopping the pipeline at the first gate | Surface a clear failure message; do not attempt to score illegible input | **Preprocessing + Instant Rejection:** Added image preprocessing (grayscale/contrast adjustment) to improve faint handwriting OCR. If OCR still failed, the system rejected the file instantly without charging the user's AI evaluation credits, preventing frustration. |
 ## Non-goals
 
 - **Batch upload** — v1 and v2 both score one answer at a time.
