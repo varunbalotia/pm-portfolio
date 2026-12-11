@@ -91,4 +91,4 @@ Specific demos referenced in the case studies below are linked in **[prototypes.
 
 ---
 
-**Contact:** [Gmail](varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](https://github.com/varunbalotia) · [rniam.com/grc](https://rniam.com/grc/)
+**Contact:** [Gmail](varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GitHub](https://github.com/varunbalotia) · [GRC Engine](https://rniam.com/grc/)
