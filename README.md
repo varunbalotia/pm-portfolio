@@ -6,7 +6,7 @@ I build AI systems for high-stakes domains (education, compliance, public sector
 Recently, I shipped v2 of an AI answer evaluation engine at EaseMyPrep, cutting manual grading time from over a day to minutes while reducing hallucination across four failure modes by ~25%. 
 Focused on building eval infrastructure, agentic workflows, and responsible AI deployment in regulated environments.
 
-The Strategy: This repo (PRDs, case studies, evals) · The Builds: [Vibe-Coded AI Portfolio](https://github.com/varunbalotia/ai-builds-portfolio) · **Contact:** [Gmail](varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [rniam.com/grc](https://rniam.com/grc/)
+The Strategy: This repo (PRDs, case studies, evals) · The Builds: [Vibe-Coded AI Portfolio](https://github.com/varunbalotia/ai-builds-portfolio) · **Contact:** [Gmail](varunbalotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/varunbalotia/) · [GRC Engine](https://rniam.com/grc/)
 
 ---
 
