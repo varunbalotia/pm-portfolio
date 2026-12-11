@@ -68,10 +68,10 @@ v1 baseline on production queries.
 
 | Risk | Mitigation | Outcome |
 |---|---|---|
-| JSON parsing loses content at page boundaries (tables, footnotes) | Spot-check extraction on every document before indexing | ⟨what happened⟩ |
-| Verification step adds latency to every answer | Run verification in parallel with answer generation | ⟨what happened⟩ |
-| Verified citations still fail when the source PDF's page numbering doesn't match the JSON | Store both printed page number and PDF page index; display the printed one | ⟨what happened⟩ |
-| 16 documents is a small corpus — retrieval may return the same chunk for different questions | Surface the retrieved chunk in the UI so the analyst can see what was used | ⟨what happened⟩ |
+| JSON parsing loses content at page boundaries (tables, footnotes) | Spot-check extraction on every document before indexing | **Hybrid Parser:** We switched to a hybrid approach: deterministic parsing for standard text, and an LLM vision model specifically for pages that contained complex tables. |
+| Verification step adds latency to every answer | Run verification in parallel with answer generation | **Accepted Tradeoff:** It added about 2 seconds to the response time. Analysts accepted this because the verified citations saved them minutes of manual PDF checking. |
+| Verified citations still fail when the source PDF's page numbering doesn't match the JSON | Store both printed page number and PDF page index; display the printed one | **Display Printed Page:** We stored both in the JSON, but the UI only displayed the printed page number (e.g., "Page 12"), because that is what analysts cite in their physical reports. |
+| 16 documents is a small corpus - retrieval may return the same chunk for different questions | Surface the retrieved chunk in the UI so the analyst can see what was used | **Intent Routing:** This is exactly why we built Intent-Based Structured Retrieval. When semantic search failed, the system routed directly to the specific JSON node, bypassing the duplicate chunk problem. |
 
 ## Non-goals
 
