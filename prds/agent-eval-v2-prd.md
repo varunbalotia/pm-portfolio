@@ -77,10 +77,10 @@ enabling export for all users.
 
 | Risk | Mitigation | Outcome |
 |---|---|---|
-| Extraction introduces errors that propagate silently through the pipeline | Show the extracted JSON to the user before running the evaluation; allow manual correction | ⟨what happened⟩ |
-| Raw text with poor structure (no headings, mixed formats) extracts badly | Validate structure before extraction; fail visibly if the document is too unstructured | ⟨what happened⟩ |
-| PDF export bloats with long audit trails | Cap audit trail detail in the PDF at stage-level; full detail remains in the JSON output | ⟨what happened⟩ |
-| Two input paths diverge over time | Pipeline parity test in the release gate: same document, both paths, identical score required | ⟨what happened⟩ |
+| Extraction introduces errors that propagate silently through the pipeline | Show the extracted JSON to the user before running the evaluation; allow manual correction | **Hidden behind Advanced:** The extraction step was surprisingly robust. We built the review screen, but it was rarely needed, so we eventually hid it behind an "Advanced" toggle to keep the UI clean. |
+| Raw text with poor structure (no headings, mixed formats) extracts badly | Validate structure before extraction; fail visibly if the document is too unstructured | **Strict Validation:** We added a minimum structure check. If the text lacked basic formatting, it rejected the file and asked the user to format it better before evaluating, preventing garbage-in-garbage-out. |
+| PDF export bloats with long audit trails | Cap audit trail detail in the PDF at stage-level; full detail remains in the JSON output | **Stage-Level Capping:** Capping it at stage-level worked perfectly. It kept the PDF to ~2 pages, which was exactly what auditors wanted to see without overwhelming them. |
+| Two input paths diverge over time | Pipeline parity test in the release gate: same document, both paths, identical score required | **Parity Confirmed:** The test gave us peace of mind, but no major divergence was found. The normalization step worked as intended, proving the extraction layer was stable. |
 
 ## Non-goals
 
